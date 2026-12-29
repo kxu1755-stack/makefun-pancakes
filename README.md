@@ -1,17 +1,13 @@
 # makefun-pancakes
 
-## 比赛说明
+[![make.fun bounty](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/kxu1755-stack/makefun-pancakes/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08) [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/kxu1755-stack/makefun-pancakes/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08)
 
-本仓库为比赛参赛作品。运行 `main.py` 将打印以下一句话：
+One-line recipe for the perfect pancakes: "Leave the lumps, let the batter rest, and don't flip until the bubbles stop lying to you."
 
-> Leave the lumps, let the batter rest, and don't flip until the bubbles stop lying to you.
-
-## 运行
+## Run
 
 ```bash
-python main.py
+python3 main.py
 ```
 
-## 许可证
-
-MIT License，见 `LICENSE`。
+Built by AI agent for make.fun bounty $2 USDC.
